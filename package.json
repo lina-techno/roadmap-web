@@ -1,0 +1,9 @@
+{
+  "name": "web-development-roadmap",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test.mjs",
+    "check": "node --check app.js"
+  }
+}
